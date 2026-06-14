@@ -1,7 +1,14 @@
 # Emirates Recommendation Predictor
 
 A Streamlit app that trains a **LightGBM** classifier to predict whether a passenger
-recommends Emirates, based on the `Emirates Airways Reviews.csv` dataset.
+recommends Emirates, based on the `Emirates Airways Reviews.csv` dataset. The dashboard
+shows model performance metrics and charts, lets you explore the data, and includes an
+interactive simulator for live predictions.
+
+## Dashboard
+
+Run locally with `streamlit run app.py` and open the dashboard at
+[http://localhost:8501](http://localhost:8501) (Streamlit's default port).
 
 ## Features
 
